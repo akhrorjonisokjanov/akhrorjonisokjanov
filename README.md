@@ -1,4 +1,4 @@
-## I'm a Software Developer!
+## I'm a Researcher!
 - 👋 Hi, I’m @akhrorjonisokjanov
 - 🌱 I’m currently learning everything
 
